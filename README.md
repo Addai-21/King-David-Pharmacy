@@ -1,2 +1,2 @@
 # King-David-Pharmacy
-A simple website about a phatmacy in my area 
+A simple website about a pharmacy in my area 

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Services and products at King David Pharmacy.">
+  <title>Services | King David Pharmacy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-bar" aria-label="Main navigation">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="King David Pharmacy crown and cross logo">King David Pharmacy</a>
+    <div class="nav-tools">
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch between light and dark theme">Dark mode</button>
+      <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html" aria-current="page">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <h1 class="page-title">Our services</h1>
+  <p>Search or filter to find what you need. Prices are examples and may change.</p>
+
+  <form class="filter-bar" id="filter-form" role="search" aria-label="Filter services" onsubmit="return false">
+    <div class="field">
+      <label for="search">Search</label>
+      <input type="search" id="search" placeholder="e.g. blood pressure">
+    </div>
+    <div class="field">
+      <label for="category">Category</label>
+      <select id="category">
+        <option value="all">All categories</option>
+        <option value="medicine">Medicines</option>
+        <option value="health">Health checks</option>
+        <option value="wellness">Wellness</option>
+        <option value="baby">Mother and baby</option>
+      </select>
+    </div>
+  </form>
+
+  <p id="result-count" class="note" aria-live="polite"></p>
+
+  <section class="service-grid" id="service-grid" aria-label="List of services">
+    <article class="card service" data-category="medicine">
+      <span class="tag">Medicines</span>
+      <h2>Prescription filling</h2>
+      <p>Bring your prescription and we will prepare it and explain how to take it.</p>
+    </article>
+    <article class="card service" data-category="medicine">
+      <span class="tag">Medicines</span>
+      <h2>Pain and fever relief</h2>
+      <p>Paracetamol, ibuprofen and other over-the-counter options.</p>
+      <p class="price">From GH&#8373;5</p>
+    </article>
+    <article class="card service" data-category="health">
+      <span class="tag">Health checks</span>
+      <h2>Blood pressure check</h2>
+      <p>Quick, free check with a pharmacist. No appointment needed.</p>
+      <p class="price">Free</p>
+    </article>
+    <article class="card service" data-category="health">
+      <span class="tag">Health checks</span>
+      <h2>Blood sugar test</h2>
+      <p>Simple finger-prick glucose test with results in minutes.</p>
+      <p class="price">GH&#8373;20</p>
+    </article>
+    <article class="card service" data-category="wellness">
+      <span class="tag">Wellness</span>
+      <h2>Vitamins and supplements</h2>
+      <p>Vitamin C, multivitamins and immune support products.</p>
+      <p class="price">From GH&#8373;15</p>
+    </article>
+    <article class="card service" data-category="wellness">
+      <span class="tag">Wellness</span>
+      <h2>First aid supplies</h2>
+      <p>Plasters, bandages, antiseptic and wound care.</p>
+    </article>
+    <article class="card service" data-category="baby">
+      <span class="tag">Mother and baby</span>
+      <h2>Baby care</h2>
+      <p>Nappies, baby wipes, rash cream and infant care products.</p>
+    </article>
+    <article class="card service" data-category="baby">
+      <span class="tag">Mother and baby</span>
+      <h2>Advice for mums</h2>
+      <p>Talk to our pharmacist about safe medicines during pregnancy and breastfeeding.</p>
+      <p class="price">Free</p>
+    </article>
+  </section>
+  <p id="no-results" class="hidden">No services match your search. Try a different word or choose All categories.</p>
+</main>
+<footer class="site-footer">
+  <p>&copy; 2026 King David Pharmacy. All rights reserved.</p>
+  <p>Always read the label and ask your pharmacist if you are unsure about a medicine.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
